@@ -1,0 +1,11 @@
+# Maximum distance for /blocklog block inspection
+inspect-distance: 6
+# Maximum history entries shown for one block
+history-limit: 10
+messages:
+  no-block: "&cПосмотри на блок на расстоянии до 6 блоков."
+  no-history: "&eДля этого блока истории пока нет."
+  header: "&8&m----------&r &dPRIMEWORLD &5BLOCKLOG &8&m----------"
+  placed: "&aПоставил: &f%player% &7(%time%)"
+  broken: "&cЗламав: &f%player% &7(%time%)"
+  footer: "&8&m----------------------------------------"
