@@ -1,0 +1,15 @@
+name: PrimeWorldBlockLog
+version: 1.0.0
+main: ua.primeworld.blocklog.PrimeWorldBlockLog
+api-version: 1.16
+author: PRIMEWORLD
+description: Records block placement and breaking history.
+commands:
+  blocklog:
+    description: Inspect the history of the block you are looking at.
+    usage: /blocklog
+    permission: primeworldblocklog.inspect
+permissions:
+  primeworldblocklog.inspect:
+    description: Allows inspecting block history.
+    default: op
